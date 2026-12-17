@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.env*
+!.env.example
+.venv/
+data/
+editions/
+*.pdf
+*.zip
+*.session
+*.log
+*.pem
+*.key
+.pytest_cache/
+*.sqlite*
+*.part
