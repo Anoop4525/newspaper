@@ -1,5 +1,11 @@
 # Munchy Server Project
 
+## Codex Cloud mode
+
+Connect this repository on main to a private Codex Cloud environment. Run `bash cloud/setup.sh` from the repository root during setup, then publish it. For each edition provide the five PDFs privately in a task with file access and ask Codex to make Munchy for that date. [AGENTS.md](AGENTS.md) describes this workflow. No Telegram credentials or separate AI API are needed for this mode. Keep input PDFs outside Git. The remaining instructions cover the separate Telegram deployment.
+
+## Telegram mode
+
 A private Telegram inbox for the Delhi edition of Munchy News. Send five original newspaper PDFs to your dedicated bot. The worker uses a vision model to choose original clippings, generates one indexed PDF and replies in the same private chat. GitHub hosts the code and tests. An always-on machine runs the bot.
 
 ## Daily use
